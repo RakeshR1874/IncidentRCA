@@ -1,0 +1,103 @@
+--------------Report-------------
+Case 1: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 10: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.0, Type: service
+Case 11: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.0, Type: service
+Case 12: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 13: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 14: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 15: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 16: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 17: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 5.0, Type: pod
+Case 18: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.5, Type: service
+Case 19: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 2: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 20: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 21: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 3.0, Type: service
+Case 22: Top 1: 0.5, Top 5: 1.0, Top 10: 1.0, Rank: 1.5, Type: host
+Case 23: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.5, Type: pod
+Case 24: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 25: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: pod
+Case 26: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: pod
+Case 27: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 3.5, Type: service
+Case 28: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 29: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 3: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: host
+Case 30: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 31: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.0, Type: service
+Case 32: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 33: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 34: Top 1: 0.5, Top 5: 1.0, Top 10: 1.0, Rank: 1.5, Type: service
+Case 35: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.0, Type: service
+Case 36: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 37: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 38: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: host
+Case 39: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: host
+Case 4: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 40: Top 1: 0.0, Top 5: 0.0, Top 10: 0.0, Rank: 40.0, Type: pod
+Case 41: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 42: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: pod
+Case 43: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 44: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: host
+Case 45: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.5, Type: service
+Case 46: Top 1: 0.0, Top 5: 0.0, Top 10: 1.0, Rank: 6.0, Type: service
+Case 47: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: host
+Case 48: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 3.0, Type: service
+Case 49: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 5: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 3.5, Type: pod
+Case 50: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: pod
+Case 51: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.5, Type: host
+Case 52: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.0, Type: service
+Case 53: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 54: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 55: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.5, Type: service
+Case 56: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 57: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.5, Type: pod
+Case 58: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 59: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 6: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 60: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: pod
+Case 61: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.5, Type: service
+Case 62: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: host
+Case 63: Top 1: 0.0, Top 5: 0.0, Top 10: 1.0, Rank: 7.0, Type: pod
+Case 64: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 65: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 66: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 67: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 68: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 69: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 7: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.5, Type: service
+Case 70: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: pod
+Case 71: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: pod
+Case 72: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: host
+Case 73: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: host
+Case 74: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 75: Top 1: 0.0, Top 5: 0.0, Top 10: 1.0, Rank: 7.0, Type: service
+Case 76: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 77: Top 1: 0.0, Top 5: 0.0, Top 10: 1.0, Rank: 6.0, Type: service
+Case 78: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.0, Type: pod
+Case 79: Top 1: 0.0, Top 5: 0.0, Top 10: 0.0, Rank: 42.5, Type: pod
+Case 8: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.0, Type: service
+Case 80: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: host
+Case 81: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 82: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 83: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 84: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 85: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: service
+Case 86: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 4.5, Type: service
+Case 87: Top 1: 0.0, Top 5: 1.0, Top 10: 1.0, Rank: 2.0, Type: service
+Case 88: Top 1: 0.0, Top 5: 0.0, Top 10: 1.0, Rank: 9.0, Type: pod
+Case 9: Top 1: 1.0, Top 5: 1.0, Top 10: 1.0, Rank: 1.0, Type: host
+============Micro ALL (88)==============
+Top 1: 0.4091, Top 5: 0.9205, Top 10: 0.9773, 
+MRR: 0.6235, MRR@3: 0.5708, MRR@5: 0.6124, MRR@10: 0.6229
+============host cases (12)==============
+Top 1: 0.7083, Top 5: 1.0000, Top 10: 1.0000, 
+MRR: 0.8389, MRR@3: 0.8389, MRR@5: 0.8389, MRR@10: 0.8389
+============service cases (50)==============
+Top 1: 0.3300, Top 5: 0.9400, Top 10: 1.0000, 
+MRR: 0.5792, MRR@3: 0.5073, MRR@5: 0.5697, MRR@10: 0.5792
+============pod cases (26)==============
+Top 1: 0.4231, Top 5: 0.8462, Top 10: 0.9231, 
+MRR: 0.6092, MRR@3: 0.5692, MRR@5: 0.5898, MRR@10: 0.6073
+==================Macro Values======================
+Top 1: 0.48713675213675217	Top 5: 0.9287179487179488	Top 10: 0.9743589743589745	MRR: 0.6757629940865235	MRR@3: 0.6384843304843305	MRR@5: 0.6661461131461132	MRR@10: 0.675140822140822	
